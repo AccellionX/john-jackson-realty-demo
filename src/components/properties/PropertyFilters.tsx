@@ -278,7 +278,7 @@ export function PropertyFilters() {
         <div className="flex items-end md:col-span-2 xl:col-span-1">
           <button
             type="submit"
-            className="w-full bg-charcoal px-4 py-3 text-[11px] uppercase tracking-[0.22em] text-ivory transition hover:bg-charcoal-soft focus-ring"
+            className="w-full bg-charcoal px-4 py-3 text-[11px] font-medium uppercase tracking-[0.22em] text-ivory transition hover:bg-charcoal-soft focus-ring"
           >
             Apply filters
           </button>

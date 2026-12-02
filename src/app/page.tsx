@@ -175,11 +175,7 @@ export default async function HomePage() {
               <Button href="/valuation" variant="gold">
                 Home valuation
               </Button>
-              <Button
-                href="/contact"
-                variant="secondary"
-                className="border-ivory/35 text-ivory hover:border-ivory"
-              >
+              <Button href="/contact" variant="onDark">
                 Contact
               </Button>
             </div>

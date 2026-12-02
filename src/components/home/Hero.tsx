@@ -49,11 +49,7 @@ export function Hero() {
             <Button href="/properties" variant="gold">
               Explore properties
             </Button>
-            <Button
-              href="/valuation"
-              variant="secondary"
-              className="border-ivory/35 text-ivory hover:border-ivory/70"
-            >
+            <Button href="/valuation" variant="onDark">
               Request valuation
             </Button>
           </div>

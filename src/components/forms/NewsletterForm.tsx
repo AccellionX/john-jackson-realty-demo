@@ -60,7 +60,7 @@ export function NewsletterForm() {
         <button
           type="submit"
           disabled={status === "loading"}
-          className="bg-gold px-5 py-3 text-[11px] uppercase tracking-[0.2em] text-charcoal transition hover:bg-gold-soft focus-ring disabled:opacity-60"
+          className="bg-gold-deep px-5 py-3 text-[11px] font-medium uppercase tracking-[0.2em] text-ivory transition hover:bg-gold focus-ring disabled:opacity-60"
         >
           {status === "loading" ? "Saving…" : "Subscribe"}
         </button>

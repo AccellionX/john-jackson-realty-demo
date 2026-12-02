@@ -81,7 +81,7 @@ export function PropertyMap({ properties }: { properties: Property[] }) {
                 className={`block whitespace-nowrap px-2.5 py-1.5 text-[10px] uppercase tracking-[0.14em] shadow-sm transition ${
                   isActive
                     ? "bg-charcoal text-ivory"
-                    : "bg-ivory/95 text-charcoal hover:bg-gold"
+                    : "bg-ivory/95 text-charcoal hover:bg-gold-deep hover:text-ivory"
                 }`}
               >
                 {formatCurrency(property.listPrice, true)}

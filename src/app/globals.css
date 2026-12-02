@@ -33,6 +33,7 @@
   --color-gold-soft: var(--gold-soft);
   --color-gold-deep: var(--gold-deep);
   --color-cream: var(--cream);
+  --color-white: #ffffff;
   --color-border: var(--border);
   --color-border-strong: var(--border-strong);
   --color-background: var(--background);
@@ -74,7 +75,6 @@ h4,
 }
 
 a {
-  color: inherit;
   text-decoration: none;
 }
 

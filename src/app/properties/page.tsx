@@ -87,7 +87,7 @@ export default async function PropertiesPage({ searchParams }: PageProps) {
           <div className="flex gap-2" role="tablist" aria-label="Results view">
             <a
               href={buildViewHref(params, "grid")}
-              className={`px-4 py-2 text-[11px] uppercase tracking-[0.18em] focus-ring ${
+              className={`px-4 py-2 text-[11px] font-medium uppercase tracking-[0.18em] focus-ring ${
                 view === "grid"
                   ? "bg-charcoal text-ivory"
                   : "border border-border text-ink"
@@ -99,7 +99,7 @@ export default async function PropertiesPage({ searchParams }: PageProps) {
             </a>
             <a
               href={buildViewHref(params, "map")}
-              className={`px-4 py-2 text-[11px] uppercase tracking-[0.18em] focus-ring ${
+              className={`px-4 py-2 text-[11px] font-medium uppercase tracking-[0.18em] focus-ring ${
                 view === "map"
                   ? "bg-charcoal text-ivory"
                   : "border border-border text-ink"
